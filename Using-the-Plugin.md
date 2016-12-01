@@ -19,3 +19,13 @@ iron:
     enabled: true   
     initial-amount: 1250
 ~~~~ 
+   
+**Commands**
+All commands which can have different currency types in the parameters such as /Pay use the currency type ID.  
+* **/Balance**: Allows players to see the balance of currency types they have access to. Aliases: /bal, /b.
+* **/BalanceOther**: Allows admins to the see the balance of other players. Aliases: /balo, /bo, /balother, /bother.
+* **/Pay**: Allows players to pay or transfer funds to another player.
+* **/Economy**: Allows access to admin economy commands. Aliases: /econ.
+* **/Economy Give**: Give funds to another player.
+* **/Economy Subtract**: Subtract funds from another player. Aliases: /Economy sub.
+* **/Economy Set**: Set a player's balance.
